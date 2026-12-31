@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite it as below."
+authors:
+  - family-names: "Adamczewski"
+    given-names: "Michał"
+    orcid: "https://orcid.org/0009-0008-0744-8429"
+title: "Chess Ratings Research: FIDE Calibration, Zak Replication, Integrity Screens"
+type: software
+date-released: 2026-12-31
+url: "https://github.com/Eklektyka/chess-ratings-research"
