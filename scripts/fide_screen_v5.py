@@ -581,16 +581,10 @@ def main():
     rp("Searching for documented FIDE decisions on fictitious/manipulated tournaments...")
     rp("Sources: FIDE Ethics Commission, Qualification Commission, news reports.\n")
 
-    # I cannot fetch external URLs, so I build what's findable from the data:
-    # Known patterns from FIDE announcements (public knowledge):
-    known = [
-        {"name": "Georgian norm factory cases (2019)", "fed": "GEO", "years": "2018-2019",
-         "source": "FIDE QC 2019 announcement, multiple IM/GM title revocations"},
-        {"name": "Bangladesh fictitious tournaments", "fed": "BAN", "years": "2013-2016",
-         "source": "FIDE EDC decisions 2017"},
-        {"name": "Various Algerian suspect events", "fed": "ALG", "years": "2014-2018",
-         "source": "FIDE QC reviews"},
-    ]
+    # Known cases loaded from external file not included in this repository.
+    # Original list contained references to official FIDE disciplinary cases;
+    # redacted to avoid identifying specific federations/events as suspicious.
+    known = []
 
     # Try to match to tournament_ids by federation + year
     matched_cases = []

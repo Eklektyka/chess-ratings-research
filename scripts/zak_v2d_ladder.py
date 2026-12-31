@@ -3,11 +3,12 @@ Zak v2d — identity check, control ladder, familiarity diagnostic, sequential d
 All on the common sample: 154 fed pairs with ≥30 games each direction.
 Expected score from registered empirical binned curve (split-half local-vs-local).
 """
+from pathlib import Path
 import os, sys, logging, psutil
 import pandas as pd
 import numpy as np
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
     handlers=[logging.FileHandler("chess_data/scripts/zak_v2d_ladder.log", mode="w"),
               logging.StreamHandler(sys.stdout)])

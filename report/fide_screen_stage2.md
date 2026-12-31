@@ -21,10 +21,10 @@
 Rank-sum of (a'), (a''), (a'''), (b), (c), (d).
 
 *Table redacted: 100 tournament-level composite scores removed to avoid identifying
-specific events as suspicious. The top-100 list was dominated by large national league
-events (French Nationale, Dutch Klasse, Belgian Interclub) where established players
-underperform because they face weaker club opponents — a structural artefact, not an
-integrity signal. See the validation section below for aggregate composition.*
+specific events as suspicious. The top-100 list was dominated by large national
+club-league events where established players underperform because they face weaker
+club opponents — a structural artefact, not an integrity signal. See the validation
+section below for aggregate composition.*
 
 ## Validation
 

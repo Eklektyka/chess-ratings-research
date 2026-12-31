@@ -8,7 +8,7 @@ import polars as pl
 import numpy as np
 from pathlib import Path
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
     handlers=[logging.FileHandler("chess_data/scripts/chase_stage0.log", mode="w"),

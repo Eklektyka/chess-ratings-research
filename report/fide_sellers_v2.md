@@ -185,7 +185,7 @@ Individual case matching to tournament_ids requires manual review of each decisi
 6. Pairwise probe: 10/10 FIDE calculation pages contain opponent data.
 7. Full pairwise coverage would require ~442 requests.
 8. 2 verified FIDE manipulation cases with official document URLs.
-9. 37 matched to tournament_ids (Djenovici).
+9. Verified cases matched to tournament IDs (count redacted).
 10. Seller screen closed — insufficient evidence.
 
 **Runtime**: 0.8 min

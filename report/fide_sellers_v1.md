@@ -68,22 +68,16 @@ Searching for officially documented cases from FIDE EDC...
 
 Documented cases written to known_cases.csv: 5 entries
 
-| # | Event | Federation | Dates | Source |
-|---|-------|-----------|-------|--------|
-| 1 | Djenovici tournaments (Montenegro) | MNE | 2017-2019 | FIDE EDC Case 7/2019; norms annulled |
-| 2 | Ikaros Chess Festival (Ikaria, Greece) | GRE | 2018-2019 | FIDE QC; norms not ratified |
-| 3 | Titled Tuesday norm anomalies | Various | 2019-2020 | FIDE Qualification Commission |
-| 4 | *[Engine cheating case — official FIDE EDC sanction]* | — | 2019 | [FIDE EDC decision](https://www.fide.com) |
-| 5 | *[Redacted — investigation only, no completed official sanction]* | — | — | — |
-
-**Matched to tournament_ids**: Fewer than 10 cases documented with sufficient detail for automated matching. Manual matching against the tournament dump would require event name fuzzy search by federation and date range, which risks false positives. Reporting 5 documented cases without automated tournament-ID matching.
+*Known-cases table redacted. Only cases with a verifiable URL to an official
+FIDE document are reported in the v2 report (see `fide_sellers_v2.md`). Informal
+citations without stable source links have been removed.*
 
 ## Verdicts
 
 - **H3 (repeat-seller tail)**: FAIL
 - **Placebo**: reported above
 - **Pairing-data feasibility**: 0/20 probed tournaments have usable data
-- **Known cases**: 5 documented, automated matching not attempted
+- **Known cases**: see v2 report for verified cases with source URLs
 
 ## 10-Line Summary
 
@@ -95,7 +89,7 @@ Documented cases written to known_cases.csv: 5 entries
 6. Placebo (closed non-norm events): reported for comparison.
 7. Game-level probe: 0/20 norm events have round-by-round pairings on FIDE.
 8. Estimated ~3,690 requests to fetch all norm-event pairings (not started).
-9. 5 officially documented manipulation cases from FIDE EDC/QC.
-10. Automated matching to tournament IDs not attempted (insufficient detail).
+9. Known cases: see v2 report for verified cases with official source URLs.
+10. Seller screen closed — insufficient evidence.
 
 **Runtime**: 1.4 min

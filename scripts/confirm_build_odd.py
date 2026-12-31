@@ -6,7 +6,7 @@ Same logic as step0_shared_tables.py section 0.3, but for odd-half players.
 import os, sys, logging, psutil
 import polars as pl
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 
 logging.basicConfig(
     level=logging.INFO,

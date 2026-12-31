@@ -7,7 +7,7 @@ import os, sys, logging, psutil, re, json, math
 import polars as pl
 import numpy as np
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
     handlers=[logging.FileHandler("chess_data/scripts/cm_route.log", mode="w"),

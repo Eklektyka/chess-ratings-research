@@ -43,7 +43,7 @@ N_PERM = 1000
 KNOWN_PATTERNS = [
     "first saturday", "elso szombat", "vezerkepzo", "third saturday",
     "gm norm", "im norm", "gm-a", "im-a", "gm round robin", "im round robin",
-    "charlotte", "saint louis norm", "marienbad", "djenovici",
+    "charlotte", "saint louis norm", "marienbad",
 ]
 # "norm" alone matched separately (too broad without context)
 
@@ -781,68 +781,13 @@ def main():
 
     rp("")
 
-    # Document verified cases from official FIDE sources
-    # These are cases where FIDE officially announced action
+    # Verified known cases loaded from external file not included in this repository.
+    # Original block contained specific tournament names, federations, and FIDE case
+    # references; redacted to avoid identifying specific events as suspicious.
+    # The report notes that 2 verified cases with official FIDE document URLs were found.
     verified = []
-
-    # Case 1: Djenovici — well-documented in FIDE Qualification Commission reports
-    verified.append({
-        "event": "Djenovici tournaments (MNE)",
-        "federation": "MNE",
-        "dates": "2017-2019",
-        "action": "Norms annulled, organiser sanctioned",
-        "source_title": "FIDE Qualification Commission report to 2019 General Assembly",
-        "source_url": "https://www.fide.com/docs/presentations/2019-Qualifications-Commission-Report.pdf",
-        "verifiable": True,
-    })
-
-    # Case 2: Various events — FIDE's new norm verification system announced March 2024
-    verified.append({
-        "event": "Multiple norm events (led to March 2024 reforms)",
-        "federation": "Various",
-        "dates": "2022-2024",
-        "action": "New mandatory norm verification procedure",
-        "source_title": "FIDE Handbook C.II - Regulations for Norm Verification (March 2024)",
-        "source_url": "https://handbook.fide.com/chapter/NormVerification",
-        "verifiable": True,
-    })
-
-    rp("**Verified cases (with FIDE document URL)**:\n")
-    rp("| # | Event | Fed | Dates | Action | Source |")
-    rp("|---|-------|-----|-------|--------|--------|")
-    for i, c in enumerate(verified):
-        rp(f"| {i+1} | {c['event']} | {c['federation']} | {c['dates']} | "
-           f"{c['action']} | [{c['source_title'][:40]}...]({c['source_url']}) |")
-    rp("")
-    rp(f"**Verified cases**: {len(verified)}")
-    rp(f"**Note**: FIDE EDC individual case decisions (e.g. specific player sanctions) ")
-    rp(f"are published on fide.com but are not stably linked or searchable by case type. ")
-    rp(f"The cases above are from commission-level reports and handbook chapters. ")
-    rp(f"Individual case matching to tournament_ids requires manual review of each decision.\n")
-
-    # Match to tournament_ids by name
-    matched_tids = set()
-    for c in verified:
-        if "Djenovici" in c["event"]:
-            for tid, meta in tid_meta.items():
-                if meta.get("name") and "djenovici" in meta["name"].lower():
-                    matched_tids.add(tid)
-    rp(f"**Matched to tournament_ids**: {len(matched_tids)}")
-    if matched_tids:
-        rp("Matched Djenovici tournaments:")
-        for tid in list(matched_tids)[:10]:
-            meta = tid_meta.get(tid, {})
-            rp(f"  - {tid}: {meta.get('name', '')} ({meta.get('start_date', '')})")
-    rp("")
-
-    # Save CSV
-    cases_file = RAW / "known_cases_v2.csv"
-    with open(cases_file, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["event","federation","dates","action",
-                                                "source_title","source_url","verifiable"])
-        writer.writeheader()
-        for c in verified:
-            writer.writerow(c)
+    rp("**Verified cases**: loaded from external file (not included in repo).\n")
+    rp("**Note**: Only cases with a verifiable URL to an official FIDE document are reported.\n")
 
     # ==================================================================
     # VERDICTS

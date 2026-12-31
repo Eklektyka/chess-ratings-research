@@ -2,11 +2,12 @@
 Zak v2b — corrections to v2. Steps 1-5 on the OSF 5% subset.
 Ordered fed pairs, ordered dyads, symmetry coverage, functional form, consistency.
 """
+from pathlib import Path
 import os, sys, logging, psutil
 import pandas as pd
 import numpy as np
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
     handlers=[logging.FileHandler("chess_data/scripts/zak_v2b_corrections.log", mode="w"),
               logging.StreamHandler(sys.stdout)])

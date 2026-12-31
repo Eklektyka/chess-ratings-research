@@ -13,7 +13,7 @@ import os, sys, logging, psutil
 import polars as pl
 import numpy as np
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 
 logging.basicConfig(
     level=logging.INFO,

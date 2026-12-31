@@ -4,11 +4,12 @@ OSF 5% subset: Traveling_Sample.dta (275K games, 38K with 1 local player).
 Registered R1-R4 committed before this script runs.
 """
 
+from pathlib import Path
 import os, sys, logging, psutil, hashlib
 import pandas as pd
 import numpy as np
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
     handlers=[logging.FileHandler("chess_data/scripts/zak_v2_game_level.log", mode="w"),

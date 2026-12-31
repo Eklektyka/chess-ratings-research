@@ -2,11 +2,12 @@
 Zak v2c — empirical binned expected-score curve.
 Steps 1-7 on OSF 5% subset + step 6 on our event-level data.
 """
+from pathlib import Path
 import os, sys, logging, psutil
 import pandas as pd
 import numpy as np
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
     handlers=[logging.FileHandler("chess_data/scripts/zak_v2c_binned.log", mode="w"),
               logging.StreamHandler(sys.stdout)])

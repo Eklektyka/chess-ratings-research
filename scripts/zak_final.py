@@ -1,11 +1,12 @@
 """
 Zak final checks: colour-aware curve, scale table, period tension.
 """
+from pathlib import Path
 import os, sys, logging, psutil
 import pandas as pd
 import numpy as np
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
     handlers=[logging.FileHandler("chess_data/scripts/zak_final.log", mode="w"),
               logging.StreamHandler(sys.stdout)])

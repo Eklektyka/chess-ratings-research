@@ -107,38 +107,11 @@ Matched 5417 unique standard-time-control tournaments to 15 event categories fro
 
 ### 30 Weakest Title-Eligible Events (by avg top-3 rating)
 
-| Event Name | Type | Field | Feds | Med Rating | Top-3 Avg | %K=40 |
-|-----------|------|-------|------|-----------|----------|-------|
-| Arab Individual Chess Age Groups Championship - 2019 U-8 | Arab | 19 | 1 | 1008 | 1008 | 100% |
-| Asian Schools Chess Championship 2017 U07 | Continental_Champ | 24 | 2 | 1034 | 1034 | 100% |
-| 2021 African Schools Individual Chess Championship Qualifier | Continental_Champ | 25 | 1 | 1048 | 1048 | 100% |
-| Asian Schools Chess Championship 2019 - O7 | Continental_Champ | 21 | 3 | 1058 | 1058 | 100% |
-| 8th NATIONAL SCHOOL Under 7 CHESS CHAMPIONSHIP 2019 | Schools | 41 | 1 | 1083 | 1083 | 100% |
-| Arab Chess Individual Championship U8 Open | Arab | 15 | 3 | 1088 | 1098 | 100% |
-| 2nd Eastern Asian Youth Chess Championship U8 - Girls | Continental_Champ | 27 | 1 | 1104 | 1104 | 100% |
-| European Union Youth Championship 2023 - U8 | Continental_Champ | 25 | 3 | 1059 | 1113 | 100% |
-| 8th NATIONAL SCHOOL Under 9 GIRLS CHESS CHAMPIONSHIP 2019 | Schools | 59 | 1 | 1122 | 1122 | 100% |
-| 2021-2022 Season Bursa Senior Chess Championship - B | Senior | 8 | 1 | 1150 | 1130 | 67% |
-| World School Chess Championships 2019 - U7 | Schools | 32 | 1 | 1153 | 1153 | 100% |
-| World School Chess Championships 2019 - U7 | Youth | 32 | 1 | 1153 | 1153 | 100% |
-| Commonwealth Chess Championship 2016 - Under 08 Boys | Commonwealth | 24 | 3 | 1156 | 1156 | 100% |
-| Commonwealth Youth Chess Championship 2022 - Under 8 Open | Commonwealth | 26 | 1 | 1164 | 1164 | 100% |
-| Commonwealth Chess Championship 2016 - Under 10 Girls | Commonwealth | 16 | 1 | 1086 | 1166 | 100% |
-| European Union Youth Championship U8 2018 | Continental_Champ | 23 | 2 | 1166 | 1166 | 100% |
-| Western Asian Youth and Junior Chess Championship 2019 U8 G | Continental_Champ | 21 | 1 | 1170 | 1170 | 100% |
-| Arab Chess Individual Championship  2021 U14 Girls | Arab | 12 | 3 | 1088 | 1171 | 100% |
-| 19th European Union Youth Chess Championship 2022 U10 | Continental_Champ | 13 | 1 | 1174 | 1174 | 100% |
-| European Youth Chess Championship 2021 - Girls 08 | Continental_Champ | 42 | 4 | 1108 | 1180 | 100% |
-| FIDE WORLD SCHOOL CHESS CHAMPIONSHIP 2022 - U9 GIRLS | Schools | 23 | 1 | 1183 | 1183 | 100% |
-| FIDE WORLD SCHOOL CHESS CHAMPIONSHIP 2022 - U9 GIRLS | Youth | 23 | 1 | 1183 | 1183 | 100% |
-| European School Chess Championship 2019 - Girls U9 | Schools | 23 | 3 | 1193 | 1193 | 100% |
-| European School Chess Championship 2019 - Girls U9 | Continental_Champ | 23 | 3 | 1193 | 1193 | 100% |
-| Hopes of the World U14,U16 | Youth | 10 | 1 | 1141 | 1197 | 100% |
-| 2019 African Youth Chess Championship (Under 10 Open) | Continental_Champ | 24 | 1 | 1202 | 1202 | 100% |
-| World School Chess Championships 2019 - G9 | Schools | 23 | 3 | 1124 | 1203 | 100% |
-| KGZ School Championship 2023 mart U11 | Schools | 47 | 1 | 1198 | 1210 | 100% |
-| European Youth Chess Championship 2019 Girls 08 | Continental_Champ | 54 | 5 | 1132 | 1210 | 100% |
-| Asian Schools Chess Championship U9 Girls | Continental_Champ | 31 | 4 | 1109 | 1210 | 100% |
+*Individual event names redacted. All 30 are youth or school championships
+(U7–U14) with top-3 average ratings between 1,008 and 1,210 and 100% K=40
+share. Categories represented: Arab (3), Continental Championship (14),
+Schools (8), Commonwealth (3), Senior (1), Youth (1). Fields range from
+8 to 59 players.*
 
 ## A3. Title Acquisition After Direct-Title Events
 

@@ -2,11 +2,12 @@
 Zak v2e — reconcile identity check pair by pair.
 Steps 1-5: find source of gap between OLS ordered-pair/2 and symmetry t.
 """
+from pathlib import Path
 import os, sys, logging, psutil
 import pandas as pd
 import numpy as np
 
-os.chdir(r"C:\Users\micha\OneDrive\Pulpit\Kalshi\Prediction_Markets_Public")
+os.chdir(Path(__file__).resolve().parents[1])
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
     handlers=[logging.FileHandler("chess_data/scripts/zak_v2e_reconcile.log", mode="w"),
               logging.StreamHandler(sys.stdout)])
